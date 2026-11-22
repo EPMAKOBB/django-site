@@ -1,0 +1,1676 @@
+{
+  "version": 1,
+  "exam_slug": "phys-ege-2027",
+  "source_slug": "fipi-phys-ege-2027",
+  "source_variant_slug": "demo-2027",
+  "name": "Демоверсия ЕГЭ 2027",
+  "source_demo_sha256": "34f98584c0f88f521884ecda2b2497de39a74968d6518c350db814e3edcda27a",
+  "source_representation": "reviewed_pdf_fragments",
+  "task_count": 28,
+  "max_primary": 53,
+  "time_minutes": null,
+  "tasks": [
+    {
+      "number": 1,
+      "order": 1,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-1",
+      "title": "Демоверсия ЕГЭ 2027. Задание 1",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-1.png)",
+      "correct_answer": [
+        "-",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.1.6"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "number": 2,
+      "order": 2,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-2",
+      "title": "Демоверсия ЕГЭ 2027. Задание 2",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-2.png)",
+      "correct_answer": [
+        "1",
+        "6",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.2.4"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "number": 3,
+      "order": 3,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-3",
+      "title": "Демоверсия ЕГЭ 2027. Задание 3",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-3.png)",
+      "correct_answer": [
+        "2",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.4.6",
+        "1.4.7",
+        "1.4.8"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "number": 4,
+      "order": 4,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-4",
+      "title": "Демоверсия ЕГЭ 2027. Задание 4",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-4.png)",
+      "correct_answer": [
+        "6",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.3.1",
+        "1.3.3"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "number": 5,
+      "order": 5,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-5",
+      "title": "Демоверсия ЕГЭ 2027. Задание 5",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-5.png)",
+      "correct_answer": [
+        "1",
+        "2",
+        "4",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.1.6",
+        "1.2.4",
+        "1.4.4",
+        "1.4.6"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "number": 6,
+      "order": 6,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-6",
+      "title": "Демоверсия ЕГЭ 2027. Задание 6",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-6.png)",
+      "correct_answer": [
+        "3",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.3.6"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "number": 7,
+      "order": 7,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-7",
+      "title": "Демоверсия ЕГЭ 2027. Задание 7",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-7.png)",
+      "correct_answer": [
+        "3",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.8",
+        "2.1.9"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "number": 8,
+      "order": 8,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-8",
+      "title": "Демоверсия ЕГЭ 2027. Задание 8",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-8.png)",
+      "correct_answer": [
+        "2",
+        "4",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.2.5"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "number": 9,
+      "order": 9,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-9",
+      "title": "Демоверсия ЕГЭ 2027. Задание 9",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-9.png)",
+      "correct_answer": [
+        "1",
+        "3",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.10",
+        "2.1.11",
+        "2.1.12"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "number": 10,
+      "order": 10,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-10",
+      "title": "Демоверсия ЕГЭ 2027. Задание 10",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-10.png)",
+      "correct_answer": [
+        "3",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.10",
+        "2.1.12"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "number": 11,
+      "order": 11,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-11",
+      "title": "Демоверсия ЕГЭ 2027. Задание 11",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-11.png)",
+      "correct_answer": [
+        "1",
+        ",",
+        "6",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.2.3",
+        "3.2.9"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "number": 12,
+      "order": 12,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-12",
+      "title": "Демоверсия ЕГЭ 2027. Задание 12",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-12.png)",
+      "correct_answer": [
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.3.4"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        10
+      ]
+    },
+    {
+      "number": 13,
+      "order": 13,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-13",
+      "title": "Демоверсия ЕГЭ 2027. Задание 13",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-13.png)",
+      "correct_answer": [
+        "5",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.6.2"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        10
+      ]
+    },
+    {
+      "number": 14,
+      "order": 14,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-14",
+      "title": "Демоверсия ЕГЭ 2027. Задание 14",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-14.png)",
+      "correct_answer": [
+        "2",
+        "4",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.1.9",
+        "3.1.11"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        10
+      ]
+    },
+    {
+      "number": 15,
+      "order": 15,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-15",
+      "title": "Демоверсия ЕГЭ 2027. Задание 15",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-15.png)",
+      "correct_answer": [
+        "3",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.5.1",
+        "3.5.2"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        11
+      ]
+    },
+    {
+      "number": 16,
+      "order": 16,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-16",
+      "title": "Демоверсия ЕГЭ 2027. Задание 16",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-16.png)",
+      "correct_answer": [
+        "0",
+        ",",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "4.3.1",
+        "4.3.2"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        11
+      ]
+    },
+    {
+      "number": 17,
+      "order": 17,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-17",
+      "title": "Демоверсия ЕГЭ 2027. Задание 17",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-17.png)",
+      "correct_answer": [
+        "2",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "4.2.2"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        12
+      ]
+    },
+    {
+      "number": 18,
+      "order": 18,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-18",
+      "title": "Демоверсия ЕГЭ 2027. Задание 18",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-18.png)",
+      "correct_answer": [
+        "3",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.4.7",
+        "2.1.12",
+        "3.1.1",
+        "3.5.1",
+        "4.3.1"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        12
+      ]
+    },
+    {
+      "number": 19,
+      "order": 19,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-19",
+      "title": "Демоверсия ЕГЭ 2027. Задание 19",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-19.png)",
+      "correct_answer": [
+        "0",
+        ",",
+        "4",
+        "0",
+        ",",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.2.2"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        13
+      ]
+    },
+    {
+      "number": 20,
+      "order": 20,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-20",
+      "title": "Демоверсия ЕГЭ 2027. Задание 20",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-20.png)",
+      "correct_answer": [
+        "2",
+        "4",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.2.5",
+        "3.2.6"
+      ],
+      "reference_solution": "",
+      "assessment_criteria": "",
+      "source_pages": [
+        14
+      ]
+    },
+    {
+      "number": 21,
+      "order": 21,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-21",
+      "title": "Демоверсия ЕГЭ 2027. Задание 21",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-21.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "3.2.3",
+        "3.2.6",
+        "3.2.10"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-21-1.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-21-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-21-2.png)",
+      "source_pages": [
+        15,
+        20,
+        21
+      ]
+    },
+    {
+      "number": 22,
+      "order": 22,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-22",
+      "title": "Демоверсия ЕГЭ 2027. Задание 22",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-22.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "1.2.4",
+        "1.2.6",
+        "1.3.6"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-22-1.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-22-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-22-2.png)",
+      "source_pages": [
+        15,
+        22,
+        23
+      ]
+    },
+    {
+      "number": 23,
+      "order": 23,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-23",
+      "title": "Демоверсия ЕГЭ 2027. Задание 23",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-23.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "2.1.9",
+        "2.1.10"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-23-1.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-23-1.png)",
+      "source_pages": [
+        16,
+        23,
+        24
+      ]
+    },
+    {
+      "number": 24,
+      "order": 24,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-24",
+      "title": "Демоверсия ЕГЭ 2027. Задание 24",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-24.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "2.1.10",
+        "2.1.13",
+        "2.1.14"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-24-1.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-24-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-24-2.png)",
+      "source_pages": [
+        16,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "number": 25,
+      "order": 25,
+      "example": null,
+      "slug": "fipi-phys-ege-2027-demo-25",
+      "title": "Демоверсия ЕГЭ 2027. Задание 25",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-25.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "3.2.4",
+        "3.2.6",
+        "3.2.7",
+        "3.3.3"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-25-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-25-2.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-25-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-25-2.png)",
+      "source_pages": [
+        16,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "number": 26,
+      "order": 26,
+      "example": 1,
+      "slug": "fipi-phys-ege-2027-demo-26-1",
+      "title": "Демоверсия ЕГЭ 2027. Задание 26 (1)",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-26.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "1.1.7",
+        "1.4.3"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-26-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-26-2.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-26-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-26-2.png)",
+      "source_pages": [
+        17,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "number": 26,
+      "order": 27,
+      "example": 2,
+      "slug": "fipi-phys-ege-2027-demo-26-2",
+      "title": "Демоверсия ЕГЭ 2027. Задание 26 (2)",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-27.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "1.2.4",
+        "1.2.7",
+        "1.2.8"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-27-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-27-2.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-27-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-27-2.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-27-3.png)",
+      "source_pages": [
+        17,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "number": 26,
+      "order": 28,
+      "example": 3,
+      "slug": "fipi-phys-ege-2027-demo-26-3",
+      "title": "Демоверсия ЕГЭ 2027. Задание 26 (3)",
+      "description": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/condition-28.png)",
+      "correct_answer": "",
+      "topic_codes": [
+        "1.3.1",
+        "1.3.3",
+        "1.3.6"
+      ],
+      "reference_solution": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-28-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-28-2.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/solution-28-3.png)",
+      "assessment_criteria": "![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-28-1.png)\n\n![Материал ФИПИ](/media/tasks/phys-ege-2027/demo-2027/criteria-28-2.png)",
+      "source_pages": [
+        17,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "condition-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-1.png",
+      "bytes": 50096,
+      "sha256": "17ede26b5cb1d060bda509d09c3757ade27830b992e78a40b4648f40247bc5b2",
+      "source_page": 6,
+      "crop": [
+        56,
+        156,
+        392,
+        355
+      ]
+    },
+    {
+      "file": "condition-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-2.png",
+      "bytes": 32913,
+      "sha256": "b88dfbd5c41a9a69f405effa958655abd15ed2b2969d0502e7c10d23cbfb1474",
+      "source_page": 6,
+      "crop": [
+        56,
+        360,
+        392,
+        438
+      ]
+    },
+    {
+      "file": "condition-3.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-3.png",
+      "bytes": 34798,
+      "sha256": "c4a78245fa470c833dd4f5a3be5c7c588f6eeb308d432bbd25e9a4bd1501af1c",
+      "source_page": 6,
+      "crop": [
+        56,
+        454,
+        392,
+        530
+      ]
+    },
+    {
+      "file": "condition-4.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-4.png",
+      "bytes": 43283,
+      "sha256": "801c137a083982117e2903eaff218146589c8caafabb904e7facfb6e472432d1",
+      "source_page": 7,
+      "crop": [
+        56,
+        50,
+        392,
+        157
+      ]
+    },
+    {
+      "file": "condition-5.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-5.png",
+      "bytes": 112087,
+      "sha256": "9e95f0ee788ae8d7aaa67b1251d259662fd1825a67ff484eb6971c952c205865",
+      "source_page": 7,
+      "crop": [
+        56,
+        168,
+        392,
+        365
+      ]
+    },
+    {
+      "file": "condition-6.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-6.png",
+      "bytes": 81946,
+      "sha256": "235be3d0a65c6a4d54ceb740acfffaa34818e3805f4f69bbe7ad3261aac10d1b",
+      "source_page": 7,
+      "crop": [
+        56,
+        375,
+        392,
+        545
+      ]
+    },
+    {
+      "file": "condition-7.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-7.png",
+      "bytes": 31820,
+      "sha256": "e6199b139269c68be2f58fa325715d69427638726d176ac8efbfbd2c206c644f",
+      "source_page": 8,
+      "crop": [
+        56,
+        63,
+        392,
+        148
+      ]
+    },
+    {
+      "file": "condition-8.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-8.png",
+      "bytes": 24691,
+      "sha256": "565033dbff84679838dbf152300953bf43d6c936fdb68fd1632e9a073ed8d69c",
+      "source_page": 8,
+      "crop": [
+        56,
+        159,
+        392,
+        225
+      ]
+    },
+    {
+      "file": "condition-9.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-9.png",
+      "bytes": 123187,
+      "sha256": "570137f9d8ca531a93d4685824f42da7c662d66db05ba92bdbf7a1e390282c53",
+      "source_page": 8,
+      "crop": [
+        56,
+        235,
+        392,
+        545
+      ]
+    },
+    {
+      "file": "condition-10.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-10.png",
+      "bytes": 107001,
+      "sha256": "09a5b6eab003c2d3b26ff2940beef82b0227b99c1517fa3ce4739a6201b67f05",
+      "source_page": 9,
+      "crop": [
+        56,
+        53,
+        392,
+        275
+      ]
+    },
+    {
+      "file": "condition-11.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-11.png",
+      "bytes": 180403,
+      "sha256": "e14ef3f772abed2a83b6c0b788b1ae837fdaac2313e11302384e21979257cb46",
+      "source_page": 9,
+      "crop": [
+        56,
+        285,
+        392,
+        545
+      ]
+    },
+    {
+      "file": "condition-12.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-12.png",
+      "bytes": 59566,
+      "sha256": "86bdff537aa17186fe0e8dcde4ddcdc071f11f5c198d2de832e56b8ea868c772",
+      "source_page": 10,
+      "crop": [
+        56,
+        55,
+        392,
+        152
+      ]
+    },
+    {
+      "file": "condition-13.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-13.png",
+      "bytes": 54234,
+      "sha256": "2a7934f4d38d27847a1dea4429270a368cd0142588e6072a7bc67fd77f0844d0",
+      "source_page": 10,
+      "crop": [
+        56,
+        161,
+        392,
+        255
+      ]
+    },
+    {
+      "file": "condition-14.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-14.png",
+      "bytes": 125587,
+      "sha256": "2ba9a65c754efd85c97f33bb1b4c133c476d95f36861659372beb58bd38ca330",
+      "source_page": 10,
+      "crop": [
+        56,
+        260,
+        392,
+        555
+      ]
+    },
+    {
+      "file": "condition-15.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-15.png",
+      "bytes": 168893,
+      "sha256": "f57d0be4f064188e41c617823adc04ecce953e4b69ff3265e1fdd12c7d30ffdf",
+      "source_page": 11,
+      "crop": [
+        56,
+        52,
+        392,
+        389
+      ]
+    },
+    {
+      "file": "condition-16.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-16.png",
+      "bytes": 31470,
+      "sha256": "0b33911c28bc20b961cba68bb734adfbf3aec62a3dc9cf559726a68ee9a7f4ab",
+      "source_page": 11,
+      "crop": [
+        56,
+        398,
+        392,
+        485
+      ]
+    },
+    {
+      "file": "condition-17.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-17.png",
+      "bytes": 117516,
+      "sha256": "2f76d39728e95bb5e7b4aa70ca9c79ffdc1d8a827020504095de484a45164db6",
+      "source_page": 12,
+      "crop": [
+        56,
+        61,
+        392,
+        309
+      ]
+    },
+    {
+      "file": "condition-18.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-18.png",
+      "bytes": 118035,
+      "sha256": "9c626237e45e7651aecc108d58c315e913ad6eca018e939e64dee1907fd3e0c7",
+      "source_page": 12,
+      "crop": [
+        56,
+        318,
+        392,
+        545
+      ]
+    },
+    {
+      "file": "condition-19.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-19.png",
+      "bytes": 389471,
+      "sha256": "8fc774d80eae2f4335e2a7b12c8db49f4e7d339b9718d7bd99d8f04d77df1870",
+      "source_page": 13,
+      "crop": [
+        56,
+        62,
+        392,
+        380
+      ]
+    },
+    {
+      "file": "condition-20.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-20.png",
+      "bytes": 73452,
+      "sha256": "8ce19b65cd4f36c4cbcab441a8feacfb602fffbe202d0ac9ef4d728088c14e97",
+      "source_page": 14,
+      "crop": [
+        56,
+        54,
+        392,
+        335
+      ]
+    },
+    {
+      "file": "condition-21.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-21.png",
+      "bytes": 85601,
+      "sha256": "571791e1c2f941e2ca2263c4558b733c121dd7d067135d403e20c5b3715bc721",
+      "source_page": 15,
+      "crop": [
+        56,
+        115,
+        392,
+        330
+      ]
+    },
+    {
+      "file": "solution-21-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-21-1.png",
+      "bytes": 118684,
+      "sha256": "682879a530881ffaa0cc0caaef20e03f1aa31de7673f7da2ce4a52d4e1e2920f",
+      "source_page": 20,
+      "crop": [
+        56,
+        287,
+        392,
+        470.5
+      ]
+    },
+    {
+      "file": "criteria-21-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-21-1.png",
+      "bytes": 59900,
+      "sha256": "0d80dd599e84ec10a09f0a125cbf1cae7f520a6e8ea681521631d34659e7e119",
+      "source_page": 20,
+      "crop": [
+        56,
+        470.5,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-21-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-21-2.png",
+      "bytes": 268401,
+      "sha256": "73454f488d77ebcff5633d4c7b7cf05526696ed41bbcf40ad9a239156f0c0c81",
+      "source_page": 21,
+      "crop": [
+        56,
+        47,
+        392,
+        535
+      ]
+    },
+    {
+      "file": "condition-22.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-22.png",
+      "bytes": 92978,
+      "sha256": "8cfe257a021f69a5257fe38e8239350d5ff9c8314ed8cbb5f285e61f3f386024",
+      "source_page": 15,
+      "crop": [
+        56,
+        425,
+        392,
+        515
+      ]
+    },
+    {
+      "file": "solution-22-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-22-1.png",
+      "bytes": 102222,
+      "sha256": "d87e42822740cc392266bb4abe2d2718669efaff3ecf67518d07182bfc656fca",
+      "source_page": 22,
+      "crop": [
+        56,
+        146,
+        392,
+        334
+      ]
+    },
+    {
+      "file": "criteria-22-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-22-1.png",
+      "bytes": 170058,
+      "sha256": "2bb25ed97eb1908a044dd7e1362f1ed85dadfe4c82836389940fbae0653c1536",
+      "source_page": 22,
+      "crop": [
+        56,
+        334,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-22-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-22-2.png",
+      "bytes": 151259,
+      "sha256": "e13f25ee27f6b439b27dd71a958a789e0ef40f8017b8778ce7fc6d1f7e3e0536",
+      "source_page": 23,
+      "crop": [
+        56,
+        30,
+        392,
+        266
+      ]
+    },
+    {
+      "file": "condition-23.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-23.png",
+      "bytes": 71000,
+      "sha256": "d4fc057eea6188a55810421e71c91329c94a1b79c2348b06378257a183f2dd3b",
+      "source_page": 16,
+      "crop": [
+        56,
+        58,
+        392,
+        197
+      ]
+    },
+    {
+      "file": "solution-23-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-23-1.png",
+      "bytes": 57280,
+      "sha256": "47af5214383fb991398546ab0dc6bfa53cfe26c8fafc8739c918b7fb434f5203",
+      "source_page": 23,
+      "crop": [
+        56,
+        399,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-23-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-23-1.png",
+      "bytes": 283587,
+      "sha256": "1882ae74865755542cebcd87547d90c95484a025dbce82243d91ec672a776de9",
+      "source_page": 24,
+      "crop": [
+        56,
+        47,
+        392,
+        500
+      ]
+    },
+    {
+      "file": "condition-24.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-24.png",
+      "bytes": 60324,
+      "sha256": "fa7bba4fe18bfc81d43e3f0cf884716662f258914be177845cc1ef369da78c2a",
+      "source_page": 16,
+      "crop": [
+        56,
+        205,
+        392,
+        297
+      ]
+    },
+    {
+      "file": "solution-24-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-24-1.png",
+      "bytes": 160579,
+      "sha256": "8c46b741e96eed477c8e738b722c4e5813e54e05bf3953f3c82e24baeaf9274f",
+      "source_page": 25,
+      "crop": [
+        56,
+        137,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-24-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-24-1.png",
+      "bytes": 287189,
+      "sha256": "75529915f78158937d8609ec3dfd64d70d1289dde00cbe1fb90084f2f8048803",
+      "source_page": 26,
+      "crop": [
+        56,
+        57,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-24-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-24-2.png",
+      "bytes": 155462,
+      "sha256": "139b14ddc6cec16b2d38198fadb3f78d1e54446e3dda380d5ecc30bf7a54d0ae",
+      "source_page": 27,
+      "crop": [
+        56,
+        47,
+        392,
+        350
+      ]
+    },
+    {
+      "file": "condition-25.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-25.png",
+      "bytes": 130250,
+      "sha256": "d58724b72054efe9bce1e65187426aad11554864935728fbe74cfc42598ffae6",
+      "source_page": 16,
+      "crop": [
+        56,
+        295,
+        392,
+        545
+      ]
+    },
+    {
+      "file": "solution-25-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-25-1.png",
+      "bytes": 178779,
+      "sha256": "f70d4c025912f7988c879f4542b59ef0c7ae2fcfad3fc81b45d04a857f42527c",
+      "source_page": 28,
+      "crop": [
+        56,
+        254,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "solution-25-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-25-2.png",
+      "bytes": 49460,
+      "sha256": "9f0736a4874bd303b8b34d03a4c3d1e4164498a45090752fc27d79a951d4d3af",
+      "source_page": 29,
+      "crop": [
+        56,
+        30,
+        392,
+        146
+      ]
+    },
+    {
+      "file": "criteria-25-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-25-1.png",
+      "bytes": 297443,
+      "sha256": "ebeb056a97aa0d40ffcdba11bfc0a5b905a7d315fe640f73fdec5c855e62b109",
+      "source_page": 29,
+      "crop": [
+        56,
+        146,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-25-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-25-2.png",
+      "bytes": 161869,
+      "sha256": "1669c967514f748518f0afff46f204165c2249c33d457ef45e153a02324a7298",
+      "source_page": 30,
+      "crop": [
+        56,
+        30,
+        392,
+        260
+      ]
+    },
+    {
+      "file": "condition-26.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-26.png",
+      "bytes": 86194,
+      "sha256": "56d473801ca66582ee53ce5751ed0923af6547dda770705cff8669101e31bf1a",
+      "source_page": 17,
+      "crop": [
+        56,
+        58,
+        392,
+        167
+      ]
+    },
+    {
+      "file": "solution-26-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-26-1.png",
+      "bytes": 235433,
+      "sha256": "04014cac9aad99053ef3c45d48e8946976388ae7e2220cccdf960178b5cd45c9",
+      "source_page": 31,
+      "crop": [
+        58,
+        157,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "solution-26-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-26-2.png",
+      "bytes": 57123,
+      "sha256": "4350127df7edff4690f38154430fcefb7ad2db2bdb18011f1ada36a8b130cb42",
+      "source_page": 32,
+      "crop": [
+        58,
+        30,
+        392,
+        155
+      ]
+    },
+    {
+      "file": "criteria-26-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-26-1.png",
+      "bytes": 191031,
+      "sha256": "4f438df17fe4caea7063323d3d3c6c15bc4cb4c0e0a98df722a297493d585b5b",
+      "source_page": 32,
+      "crop": [
+        58,
+        155,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-26-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-26-2.png",
+      "bytes": 262919,
+      "sha256": "f6145a1682165bda2dd2e541f08b666b3b5a7f110d08bef349f81946bdfc9464",
+      "source_page": 33,
+      "crop": [
+        58,
+        47,
+        392,
+        535
+      ]
+    },
+    {
+      "file": "condition-27.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-27.png",
+      "bytes": 110652,
+      "sha256": "b33bdf1ff1f3f3b445e8ea499a214f531c4eb32459c9974bc76e087d40d4f8d1",
+      "source_page": 17,
+      "crop": [
+        56,
+        185,
+        392,
+        343
+      ]
+    },
+    {
+      "file": "solution-27-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-27-1.png",
+      "bytes": 132673,
+      "sha256": "64fa0061d4ece9ad708e528c2c476c68e68a68c0faa1092730308ac0a79a79ee",
+      "source_page": 34,
+      "crop": [
+        58,
+        220,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "solution-27-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-27-2.png",
+      "bytes": 169449,
+      "sha256": "c801de810a2925474d70c81a20d5b1f6aacab32acfb7357a885b3e21f949ce7f",
+      "source_page": 35,
+      "crop": [
+        58,
+        30,
+        392,
+        340
+      ]
+    },
+    {
+      "file": "criteria-27-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-27-1.png",
+      "bytes": 84590,
+      "sha256": "fe0b0385752847ae5fe03a552da34c0253b89ab448a19c336704356b34c659ad",
+      "source_page": 35,
+      "crop": [
+        58,
+        340,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-27-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-27-2.png",
+      "bytes": 286970,
+      "sha256": "b55b4cee0a0abab538b9244ff7bf6b50e252ed8ed31a38618690ac558d04c519",
+      "source_page": 36,
+      "crop": [
+        58,
+        47,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-27-3.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-27-3.png",
+      "bytes": 152737,
+      "sha256": "d31d48238f97581b5ae99cf0a24051b4329e69fc24f1ec89315f5681dfe624d3",
+      "source_page": 37,
+      "crop": [
+        58,
+        47,
+        392,
+        435
+      ]
+    },
+    {
+      "file": "condition-28.png",
+      "path": "tasks/phys-ege-2027/demo-2027/condition-28.png",
+      "bytes": 94875,
+      "sha256": "8a86fa981875014f3deb67625dce9fdb40c9489c68b512274953cc351e5d55a0",
+      "source_page": 17,
+      "crop": [
+        56,
+        365,
+        392,
+        495
+      ]
+    },
+    {
+      "file": "solution-28-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-28-1.png",
+      "bytes": 145361,
+      "sha256": "eb38c4c070448b74794feba0b3e1b305982298a57e0c4bae40bf0d5bce9f0343",
+      "source_page": 38,
+      "crop": [
+        58,
+        197,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "solution-28-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-28-2.png",
+      "bytes": 218075,
+      "sha256": "8ddd11fcde6d08f6ba09a846b8e1c138ac01193721f0b56384ea8a028774a7e7",
+      "source_page": 39,
+      "crop": [
+        58,
+        47,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "solution-28-3.png",
+      "path": "tasks/phys-ege-2027/demo-2027/solution-28-3.png",
+      "bytes": 59970,
+      "sha256": "ab34ace1c2765eaeb2b961b82ce968b3036363df6dd4e9eaaff8c0a439a1a44e",
+      "source_page": 40,
+      "crop": [
+        58,
+        30,
+        392,
+        147
+      ]
+    },
+    {
+      "file": "criteria-28-1.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-28-1.png",
+      "bytes": 268985,
+      "sha256": "32582d3cb3925dac37c767be12894af6f4f2e308b4752866b961bc5e4aaf45a3",
+      "source_page": 40,
+      "crop": [
+        58,
+        147,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "criteria-28-2.png",
+      "path": "tasks/phys-ege-2027/demo-2027/criteria-28-2.png",
+      "bytes": 268973,
+      "sha256": "434138840612d69aa505e412c93807ad5a747023c7630d9d0b8214db315ce607",
+      "source_page": 41,
+      "crop": [
+        58,
+        47,
+        392,
+        475
+      ]
+    },
+    {
+      "file": "reference-4.png",
+      "path": "tasks/phys-ege-2027/demo-2027/reference-4.png",
+      "bytes": 279342,
+      "sha256": "df84fee72ab0409aa86e3f26a69c58fe01d9c7afae0fb46c669cc1be7afdf471",
+      "source_page": 4,
+      "crop": [
+        56,
+        30,
+        392,
+        550
+      ]
+    },
+    {
+      "file": "reference-5.png",
+      "path": "tasks/phys-ege-2027/demo-2027/reference-5.png",
+      "bytes": 136269,
+      "sha256": "d3574e8543a29e20d5521c190be7f968758819f0c7e45eed18a9c5cf9286e685",
+      "source_page": 5,
+      "crop": [
+        56,
+        30,
+        392,
+        550
+      ]
+    }
+  ]
+}

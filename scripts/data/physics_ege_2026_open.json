@@ -1,0 +1,1180 @@
+{
+  "version": 1,
+  "exam_slug": "phys-ege-2026",
+  "name": "Открытый вариант ФИПИ 2026",
+  "variant_slug": "physics-ege-2026-open-var",
+  "source_slug": "fipi-phys-ege-2026-open",
+  "source_variant_slug": "open-var-2026",
+  "source_document": "Открытый вариант ФИПИ 2026, предоставленный PDF; классификация позиций по фактическому содержанию этого варианта.",
+  "source_sha256": {
+    "variant": "f4a2f6f769fc230c8bbfa2766f0a800f571ec6e22d71fef7551137c9949d3a62",
+    "answers": "1ed357125106ef33109e38c1e631571e87a628ece1c87bd93859ccba5136aea2"
+  },
+  "answer_sheet_publisher_verified": false,
+  "task_count": 26,
+  "max_primary": 45,
+  "time_minutes": 235,
+  "tasks": [
+    {
+      "number": 1,
+      "slug": "fipi-phys-ege-2026-open-1",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 1",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-1.png)",
+      "correct_answer": [
+        "-",
+        "1",
+        "6",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.1.6"
+      ],
+      "source_pdf_page": 2,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 2,
+      "slug": "fipi-phys-ege-2026-open-2",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 2",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-2.png)",
+      "correct_answer": [
+        "2",
+        "5",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.2.7"
+      ],
+      "source_pdf_page": 2,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 3,
+      "slug": "fipi-phys-ege-2026-open-3",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 3",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-3.png)",
+      "correct_answer": [
+        "4",
+        "8",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.4.3"
+      ],
+      "source_pdf_page": 3,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 4,
+      "slug": "fipi-phys-ege-2026-open-4",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 4",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-4.png)",
+      "correct_answer": [
+        "0",
+        ",",
+        "0",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.3.6"
+      ],
+      "source_pdf_page": 3,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 5,
+      "slug": "fipi-phys-ege-2026-open-5",
+      "reuse_slug": "fipi-phys-ege-2027-demo-5",
+      "title": "Открытый вариант ФИПИ 2026. Задание 5",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-5.png)",
+      "correct_answer": [
+        "1",
+        "2",
+        "4",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.1.6",
+        "1.2.4",
+        "1.4.4",
+        "1.4.6"
+      ],
+      "source_pdf_page": 3,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 6,
+      "slug": "fipi-phys-ege-2026-open-6",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 6",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-6.png)",
+      "correct_answer": [
+        "1",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.5.1"
+      ],
+      "source_pdf_page": 3,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 7,
+      "slug": "fipi-phys-ege-2026-open-7",
+      "reuse_slug": "fipi-phys-ege-2027-demo-7",
+      "title": "Открытый вариант ФИПИ 2026. Задание 7",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-7.png)",
+      "correct_answer": [
+        "3",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.8",
+        "2.1.9"
+      ],
+      "source_pdf_page": 3,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 8,
+      "slug": "fipi-phys-ege-2026-open-8",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 8",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-8.png)",
+      "correct_answer": [
+        "2",
+        "2",
+        "0",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.2.7"
+      ],
+      "source_pdf_page": 4,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 9,
+      "slug": "fipi-phys-ege-2026-open-9",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 9",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-9.png)",
+      "correct_answer": [
+        "2",
+        "4",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.16",
+        "2.2.4",
+        "2.2.5"
+      ],
+      "source_pdf_page": 4,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 10,
+      "slug": "fipi-phys-ege-2026-open-10",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 10",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-10.png)",
+      "correct_answer": [
+        "1",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.9",
+        "2.1.12"
+      ],
+      "source_pdf_page": 4,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 11,
+      "slug": "fipi-phys-ege-2026-open-11",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 11",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-11.png)",
+      "correct_answer": [
+        "3",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.1.2"
+      ],
+      "source_pdf_page": 4,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 12,
+      "slug": "fipi-phys-ege-2026-open-12",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 12",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-12.png)",
+      "correct_answer": [
+        "4",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.4.6"
+      ],
+      "source_pdf_page": 4,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 13,
+      "slug": "fipi-phys-ege-2026-open-13",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 13",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-13.png)",
+      "correct_answer": [
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.6.7",
+        "3.6.8"
+      ],
+      "source_pdf_page": 5,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 14,
+      "slug": "fipi-phys-ege-2026-open-14",
+      "reuse_slug": "fipi-phys-ege-2027-demo-14",
+      "title": "Открытый вариант ФИПИ 2026. Задание 14",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-14.png)",
+      "correct_answer": [
+        "2",
+        "4",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.1.9",
+        "3.1.11"
+      ],
+      "source_pdf_page": 5,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 15,
+      "slug": "fipi-phys-ege-2026-open-15",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 15",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-15.png)",
+      "correct_answer": [
+        "3",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.3.4"
+      ],
+      "source_pdf_page": 5,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 16,
+      "slug": "fipi-phys-ege-2026-open-16",
+      "reuse_slug": "fipi-phys-ege-2027-demo-16",
+      "title": "Открытый вариант ФИПИ 2026. Задание 16",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-16.png)",
+      "correct_answer": [
+        "0",
+        ",",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "4.3.1",
+        "4.3.2"
+      ],
+      "source_pdf_page": 5,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 17,
+      "slug": "fipi-phys-ege-2026-open-17",
+      "reuse_slug": "fipi-phys-ege-2027-demo-17",
+      "title": "Открытый вариант ФИПИ 2026. Задание 17",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-17.png)",
+      "correct_answer": [
+        "2",
+        "1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "4.2.2"
+      ],
+      "source_pdf_page": 5,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 18,
+      "slug": "fipi-phys-ege-2026-open-18",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 18",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-18.png)",
+      "correct_answer": [
+        "3",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "1.4.6",
+        "2.2.5",
+        "3.1.2",
+        "3.5.5",
+        "4.3.2"
+      ],
+      "source_pdf_page": 6,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 19,
+      "slug": "fipi-phys-ege-2026-open-19",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 19",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-19.png)",
+      "correct_answer": [
+        "0",
+        ",",
+        "1",
+        "8",
+        "0",
+        ",",
+        "0",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "3.2.1"
+      ],
+      "source_pdf_page": 6,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 20,
+      "slug": "fipi-phys-ege-2026-open-20",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 20",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-20.png)",
+      "correct_answer": [
+        "1",
+        "5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "topic_codes": [
+        "2.1.9"
+      ],
+      "source_pdf_page": 6,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    },
+    {
+      "number": 21,
+      "slug": "fipi-phys-ege-2026-open-21",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 21",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-21.png)",
+      "correct_answer": {},
+      "topic_codes": [
+        "2.1.10",
+        "2.1.12",
+        "2.2.6"
+      ],
+      "source_pdf_page": 7,
+      "reference_solution": "По графику: $1=(T_0,V_0)$, $2=(3T_0,V_0)$, $3=(3T_0,3V_0)$. Обозначим $p_0=RT_0/V_0$.\nИз $pV=RT$ получаем $p_1=p_3=p_0$, $p_2=3p_0$. На диаграмме $p$–$V$: 1→2 — вертикальный отрезок при $V=V_0$; 2→3 — изотерма $pV=3RT_0$; 3→1 — горизонтальный отрезок при $p=p_0$.\nРабота газа при изотермическом расширении $A_{23}=3RT_0\\ln3$. Работа внешних сил при изобарном сжатии $A_{\\mathrm{вн},31}=p_0(3V_0-V_0)=2RT_0$.\nСледовательно, $A_{23}>A_{\\mathrm{вн},31}$. Это видно и по площадям: изотерма на всём интервале $V_0<V<3V_0$ выше горизонтальной прямой $p=p_0$.\n\n\n![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/solution-21-pv.png)",
+      "assessment_criteria": "Учебные критерии самооценки сайта; не официальные критерии ФИПИ.\n\n3 балла: верно определены процессы и давления, построен правильный p–V-график с направлением обхода и обосновано сравнение работ.\n2 балла: сравнение работ обосновано верно, но есть отдельный недочёт в графике/обозначениях; либо график верен, а обоснование сравнения неполно.\n1 балл: верно определены процессы или получены существенные правильные элементы графика/сравнения, но полного обоснования нет.\n0 баллов: отсутствуют содержательно правильные элементы решения."
+    },
+    {
+      "number": 22,
+      "slug": "fipi-phys-ege-2026-open-22",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 22",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-22.png)",
+      "correct_answer": {},
+      "topic_codes": [
+        "1.4.3"
+      ],
+      "source_pdf_page": 7,
+      "reference_solution": "В горизонтальном направлении внешним импульсом за короткое время выстрела пренебрегаем: лёд очень гладкий. До выстрела импульс системы равен нулю.\nПо закону сохранения импульса $MV+mv=0$. Поэтому $|V|=mv/M=0{,}03\\cdot360/120=0{,}09$ м/с.\nСани движутся в сторону, противоположную направлению выстрела.",
+      "assessment_criteria": "Учебные критерии самооценки сайта; не официальные критерии ФИПИ.\n\n2 балла: обоснован закон сохранения импульса, записано уравнение и получен ответ 0,09 м/с с единицами измерения.\n1 балл: закон и уравнение записаны верно, но есть ошибка вычисления/единиц или решение не завершено.\n0 баллов: нет верного физического уравнения; один числовой ответ без решения не оценивается."
+    },
+    {
+      "number": 23,
+      "slug": "fipi-phys-ege-2026-open-23",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 23",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-23.png)",
+      "correct_answer": {},
+      "topic_codes": [
+        "1.2.4",
+        "3.3.3"
+      ],
+      "source_pdf_page": 7,
+      "reference_solution": "До включения тока сумма натяжений нитей равна $mg$. Чтобы натяжение каждой нити уменьшилось вдвое, сила Ампера должна быть направлена вверх и равна $mg/2$.\nПри перпендикулярности проводника магнитному полю $F_A=BIl$. Условие равновесия: $mg/2+BIl=mg$.\nОтсюда $I=(m/l)g/(2B)=0{,}01\\cdot10/(2\\cdot0{,}010)=5$ А. Направление тока выбирается по правилу левой руки так, чтобы сила Ампера была направлена вверх.",
+      "assessment_criteria": "Учебные критерии самооценки сайта; не официальные критерии ФИПИ.\n\n2 балла: обосновано уменьшение суммарного натяжения до mg/2, сила Ампера направлена вверх, записаны F_A=BIl и условие равновесия; получен ответ 5 А.\n1 балл: присутствует верная физическая основа решения, но допущен один существенный недочёт или ошибка расчёта/единиц.\n0 баллов: физическая основа решения отсутствует либо ошибочна; один ответ без решения не оценивается."
+    },
+    {
+      "number": 24,
+      "slug": "fipi-phys-ege-2026-open-24",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 24",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-24.png)",
+      "correct_answer": {},
+      "topic_codes": [
+        "1.3.6",
+        "2.1.10"
+      ],
+      "source_pdf_page": 7,
+      "reference_solution": "У поверхности Земли зонд удерживают направленной вниз силой $F=1000$ Н. Поэтому сила Архимеда $F_{A0}=mg+F=20\\cdot10+1000=1200$ Н.\nНа высоте установившегося равновесия $F_{A1}=mg=200$ Н. По закону Архимеда и условию $V_1=2V_0$:\n$\\rho_1/\\rho_0=(F_{A1}/F_{A0})(V_0/V_1)=1/12$.\nДля окружающего воздуха $\\rho=p\\mu/(RT)$. Температуры в кельвинах: $T_0=290$ К, $T_1=230$ К. Следовательно,\n$p_1=p_0(\\rho_1/\\rho_0)(T_1/T_0)=10^5\\cdot230/(12\\cdot290)\\approx6{,}61\\cdot10^3$ Па.\nОтвет: приблизительно 6,6 кПа. Использована модель идеального газа для окружающего воздуха с неизменной молярной массой.",
+      "assessment_criteria": "Учебные критерии самооценки сайта; не официальные критерии ФИПИ.\n\n3 балла: записаны оба условия равновесия и закон Архимеда, получено отношение плотностей 1/12, использовано уравнение идеального газа для воздуха и найдено давление около 6,6 кПа.\n2 балла: все необходимые физические соотношения верны, но есть вычислительная ошибка, ошибка единиц или неполнота обозначений.\n1 балл: есть существенная верная часть решения (например, силы Архимеда и отношение плотностей), но не хватает одного необходимого соотношения или завершения.\n0 баллов: существенных верных элементов нет; один ответ без решения не оценивается."
+    },
+    {
+      "number": 25,
+      "slug": "fipi-phys-ege-2026-open-25",
+      "reuse_slug": null,
+      "title": "Открытый вариант ФИПИ 2026. Задание 25",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-25.png)",
+      "correct_answer": {},
+      "topic_codes": [
+        "3.6.6",
+        "3.6.7",
+        "3.6.8"
+      ],
+      "source_pdf_page": 7,
+      "reference_solution": "Фокусное расстояние $f=1/D=-0{,}10$ м. Источник находится на расстоянии $a=1{,}5|f|=0{,}15$ м.\nИз формулы тонкой линзы $1/f=1/a+1/b$ получаем $b=-0{,}06$ м: изображение мнимое и расположено в 6 см перед линзой.\nКрайние лучи проходят через края открытой части линзы радиусом $r=5$ см; их обратные продолжения пересекаются в мнимом изображении. По подобию треугольников радиус пятна на экране $R/r=(|b|+L)/|b|$, где $L=10$ см.\nДиаметр $d=2R=2\\cdot5\\cdot(6+10)/6\\approx26{,}7$ см.\n\n\n![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/solution-25-rays.png)",
+      "assessment_criteria": "Учебные критерии самооценки сайта; не официальные критерии ФИПИ.\n\n3 балла: найдено мнимое изображение в 6 см перед линзой, показаны крайние лучи и их обратные продолжения, применено подобие треугольников и получен диаметр около 26,7 см.\n2 балла: физический способ решения верен, но есть ошибка расчёта/единиц или отдельный недочёт в рисунке.\n1 балл: правильно применена формула линзы или верно построены крайние лучи, но решение существенно не завершено.\n0 баллов: существенных верных элементов нет; один ответ без решения не оценивается."
+    },
+    {
+      "number": 26,
+      "slug": "fipi-phys-ege-2026-open-26",
+      "reuse_slug": "fipi-phys-ege-2027-demo-26-2",
+      "title": "Открытый вариант ФИПИ 2026. Задание 26",
+      "description": "![Материал задания](/media/tasks/phys-ege-2026/open-var-2026/condition-26.png)",
+      "correct_answer": {},
+      "topic_codes": [
+        "1.2.4",
+        "1.2.7",
+        "1.2.8"
+      ],
+      "source_pdf_page": 7,
+      "reference_solution": "",
+      "assessment_criteria": ""
+    }
+  ],
+  "assets": [
+    {
+      "file": "condition-1.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-1.png",
+      "bytes": 56577,
+      "sha256": "6ab78c39f318584d896c922bc00fc41d6b7f7324a8003d760ca6d529114cf234",
+      "source_pdf_page": 2,
+      "side": 1,
+      "crop": [
+        25,
+        165,
+        398,
+        330
+      ]
+    },
+    {
+      "file": "condition-2.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-2.png",
+      "bytes": 35745,
+      "sha256": "7e46c1ad69ca05637435ffe388ef77a726dd8c1b268453ed35a6065131e08d88",
+      "source_pdf_page": 2,
+      "side": 1,
+      "crop": [
+        25,
+        342,
+        398,
+        535
+      ]
+    },
+    {
+      "file": "condition-3.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-3.png",
+      "bytes": 34754,
+      "sha256": "4537d3bfe24f13721d875c059b22a12260a7bcc79588e795da88421777727bea",
+      "source_pdf_page": 3,
+      "side": 0,
+      "crop": [
+        25,
+        65,
+        398,
+        165
+      ]
+    },
+    {
+      "file": "condition-4.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-4.png",
+      "bytes": 29351,
+      "sha256": "7b7cf91e2968c6c13d2614d7dfe192107570072457ce0636aa75e23d8205d1a7",
+      "source_pdf_page": 3,
+      "side": 0,
+      "crop": [
+        25,
+        180,
+        398,
+        270
+      ]
+    },
+    {
+      "file": "condition-5.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-5.png",
+      "bytes": 110282,
+      "sha256": "8ffd56b73fd176f1aff432922a84298f755585aa94d106a28e79bed6f4879c8f",
+      "source_pdf_page": 3,
+      "side": 0,
+      "crop": [
+        25,
+        284,
+        398,
+        530
+      ]
+    },
+    {
+      "file": "condition-6.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-6.png",
+      "bytes": 148148,
+      "sha256": "07aa3a3d14b7fbf322b2f6f00e0c4f82b7b976d626d52c770768798ff5f2b87f",
+      "source_pdf_page": 3,
+      "side": 1,
+      "crop": [
+        25,
+        65,
+        398,
+        380
+      ]
+    },
+    {
+      "file": "condition-7.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-7.png",
+      "bytes": 30432,
+      "sha256": "c47c2502d364322450916600cf8de3da1695d58680f286b19bc6517e96199c86",
+      "source_pdf_page": 3,
+      "side": 1,
+      "crop": [
+        25,
+        394,
+        398,
+        485
+      ]
+    },
+    {
+      "file": "condition-8.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-8.png",
+      "bytes": 31671,
+      "sha256": "15d15bb826d9894ee7009890ab55ff2005da05f85608f1b812d6a9977a70707a",
+      "source_pdf_page": 4,
+      "side": 0,
+      "crop": [
+        25,
+        65,
+        398,
+        165
+      ]
+    },
+    {
+      "file": "condition-9.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-9.png",
+      "bytes": 134978,
+      "sha256": "c1b7d92bc5dd9fee149ea4626cc4843824ef92804edddf4b7aad0c22317dcec9",
+      "source_pdf_page": 4,
+      "side": 0,
+      "crop": [
+        25,
+        180,
+        398,
+        515
+      ]
+    },
+    {
+      "file": "condition-10.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-10.png",
+      "bytes": 107622,
+      "sha256": "aaed0722029fc65385dd2cf15c9777dee20308665b42f1a38e2904c29d7388f0",
+      "source_pdf_page": 4,
+      "side": 1,
+      "crop": [
+        25,
+        65,
+        398,
+        300
+      ]
+    },
+    {
+      "file": "condition-11.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-11.png",
+      "bytes": 40494,
+      "sha256": "9755a1c215faf8a4a4715f01c9d8bce50a36ef96d61aedd5cf3b64fa299ca1d9",
+      "source_pdf_page": 4,
+      "side": 1,
+      "crop": [
+        25,
+        313,
+        398,
+        395
+      ]
+    },
+    {
+      "file": "condition-12.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-12.png",
+      "bytes": 50933,
+      "sha256": "58591fc1b73a74b177d819a38b6db97b6f3b2d5ff2c8830212b364dee6588e64",
+      "source_pdf_page": 4,
+      "side": 1,
+      "crop": [
+        25,
+        406,
+        398,
+        535
+      ]
+    },
+    {
+      "file": "condition-13.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-13.png",
+      "bytes": 38860,
+      "sha256": "f248e83d2d5c26fbb52e6e6add213a41b2043bbe6dd093b38436be5bfae6f286",
+      "source_pdf_page": 5,
+      "side": 0,
+      "crop": [
+        25,
+        65,
+        398,
+        228
+      ]
+    },
+    {
+      "file": "condition-14.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-14.png",
+      "bytes": 126905,
+      "sha256": "83adcc750db915b26638d53c8af9a5cfbc0c3178d1a28bd3b264849bd9b01bad",
+      "source_pdf_page": 5,
+      "side": 0,
+      "crop": [
+        25,
+        235,
+        398,
+        535
+      ]
+    },
+    {
+      "file": "condition-15.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-15.png",
+      "bytes": 86830,
+      "sha256": "fcecebd316f7c15fbce980f217fd84c3969004ff0f5ea447159c52e22d628393",
+      "source_pdf_page": 5,
+      "side": 1,
+      "crop": [
+        25,
+        53,
+        398,
+        230
+      ]
+    },
+    {
+      "file": "condition-16.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-16.png",
+      "bytes": 32243,
+      "sha256": "4d2c01b4f2751c360ec3389c931f098b4e33997d73c27df128aad4d0fee45184",
+      "source_pdf_page": 5,
+      "side": 1,
+      "crop": [
+        25,
+        240,
+        398,
+        308
+      ]
+    },
+    {
+      "file": "condition-17.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-17.png",
+      "bytes": 112611,
+      "sha256": "4adec49d6ebe4a6f86f640af7521a79e47613d497b0969d8579888462689062f",
+      "source_pdf_page": 5,
+      "side": 1,
+      "crop": [
+        25,
+        317,
+        398,
+        540
+      ]
+    },
+    {
+      "file": "condition-18.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-18.png",
+      "bytes": 110643,
+      "sha256": "8dd87c162e0a6fce5a12277e1603027b915204b88b99341f358d4bafb569421b",
+      "source_pdf_page": 6,
+      "side": 0,
+      "crop": [
+        25,
+        55,
+        398,
+        229
+      ]
+    },
+    {
+      "file": "condition-19.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-19.png",
+      "bytes": 299416,
+      "sha256": "175e7899fda68b5132a9cc8a2aeb0732d649703a276349a6529393e216507113",
+      "source_pdf_page": 6,
+      "side": 0,
+      "crop": [
+        25,
+        230,
+        398,
+        535
+      ]
+    },
+    {
+      "file": "condition-20.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-20.png",
+      "bytes": 138646,
+      "sha256": "4d04a2e807534bb3b42f58d0e03ebf9969de8d9664036c955c91fccff5fc526b",
+      "source_pdf_page": 6,
+      "side": 1,
+      "crop": [
+        25,
+        68,
+        398,
+        370
+      ]
+    },
+    {
+      "file": "condition-21.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-21.png",
+      "bytes": 87703,
+      "sha256": "394dc15b24f489fa6c51b53aab34d301e2c0058c810b2f708069ebb9422e1687",
+      "source_pdf_page": 7,
+      "side": 0,
+      "crop": [
+        25,
+        134,
+        398,
+        270
+      ]
+    },
+    {
+      "file": "condition-22.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-22.png",
+      "bytes": 56554,
+      "sha256": "87efdc3c0bedccd1650338e77144d68514365f7d70ab90125a44c8a16b7bb378",
+      "source_pdf_page": 7,
+      "side": 0,
+      "crop": [
+        25,
+        354,
+        398,
+        430
+      ]
+    },
+    {
+      "file": "condition-23.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-23.png",
+      "bytes": 55326,
+      "sha256": "48e3532426dc6cb4e982f484667a7c45ab2be25d46e0b6d8a6cbb745396931a3",
+      "source_pdf_page": 7,
+      "side": 0,
+      "crop": [
+        25,
+        440,
+        398,
+        530
+      ]
+    },
+    {
+      "file": "condition-24.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-24.png",
+      "bytes": 56865,
+      "sha256": "5d7b4b0721566c70849b65898bf7cc416d32f46400670975d8b2084f4a32cf19",
+      "source_pdf_page": 7,
+      "side": 1,
+      "crop": [
+        25,
+        65,
+        398,
+        165
+      ]
+    },
+    {
+      "file": "condition-25.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-25.png",
+      "bytes": 54474,
+      "sha256": "899b0a88f03acf48b7ab0aa834fc44b2152072be5039c690639f9021f3375742",
+      "source_pdf_page": 7,
+      "side": 1,
+      "crop": [
+        25,
+        183,
+        398,
+        285
+      ]
+    },
+    {
+      "file": "condition-26.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/condition-26.png",
+      "bytes": 107652,
+      "sha256": "8afa43af2b7b64a8ca63b3cd1ed9f927ad287d8f25605855d306a6118c391ff1",
+      "source_pdf_page": 7,
+      "side": 1,
+      "crop": [
+        25,
+        301,
+        398,
+        450
+      ]
+    },
+    {
+      "file": "reference-1.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/reference-1.png",
+      "bytes": 269192,
+      "sha256": "0e482cc989512f9df93192dc3a4581b4aa64404bd9eb204216fbd3e689114a61",
+      "source_pdf_page": 1,
+      "side": 1,
+      "crop": [
+        40,
+        50,
+        398,
+        535
+      ]
+    },
+    {
+      "file": "reference-2.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/reference-2.png",
+      "bytes": 78712,
+      "sha256": "7dbea825bcfe29e899aa4b0560f7a3ecdeb1b5f8ee25dec99f91e0115529afd0",
+      "source_pdf_page": 2,
+      "side": 0,
+      "crop": [
+        40,
+        65,
+        398,
+        260
+      ]
+    },
+    {
+      "file": "open-var-2026.pdf",
+      "path": "tasks/phys-ege-2026/open-var-2026/open-var-2026.pdf",
+      "bytes": 691377,
+      "sha256": "f4a2f6f769fc230c8bbfa2766f0a800f571ec6e22d71fef7551137c9949d3a62",
+      "kind": "original_pdf"
+    },
+    {
+      "file": "solution-21-pv.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/solution-21-pv.png",
+      "bytes": 9414,
+      "sha256": "2bb2f5c107dc077fab35973d3ec0ec640d5ddb8a3712dfc6c72dbbf32b09c575",
+      "kind": "site_solution_diagram"
+    },
+    {
+      "file": "solution-25-rays.png",
+      "path": "tasks/phys-ege-2026/open-var-2026/solution-25-rays.png",
+      "bytes": 12435,
+      "sha256": "06b510b1ed963a52bca354809c8107ce6b961e821a5492d9bc151417cd71d553",
+      "kind": "site_solution_diagram"
+    }
+  ]
+}

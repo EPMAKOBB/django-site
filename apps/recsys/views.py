@@ -301,9 +301,15 @@ def training_page(request, exam_slug: str):
 
 def _exam_public_context(catalog, exam, request):
     # Variant visibility depends on current task publication; do not cache it.
+    related_slugs = (exam.get("publication_info") or {}).get("additional_variant_slugs", [])
+    related_slugs = [slug for slug in related_slugs if isinstance(slug, str)] if isinstance(related_slugs, list) else []
+    related = Q(slug__in=related_slugs, exam_version__subject_id=exam["subject_id"],
+                exam_version__exam_kind=exam["exam_kind"])
+    related &= ~Q(exam_version__status="archived") & ~Q(kind=VariantTemplate.Kind.PERSONAL)
     static_variants = public_ready_variant_templates(
         VariantTemplate.objects.filter(
-            exam_version_id=exam["pk"], is_public=True, page__is_public=True,
+            Q(exam_version_id=exam["pk"]) | related,
+            is_public=True, page__is_public=True,
         ).select_related("page").order_by("display_order", "name")
     )
     return {

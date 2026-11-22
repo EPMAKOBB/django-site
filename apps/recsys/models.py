@@ -144,6 +144,8 @@ class TaskType(TimeStampedModel):
         BINARY = "binary", "Binary (0/1)"
         ORDERED_ONE_ERROR = "ordered_one_error", "Последовательность: одна ошибка (0–2)"
         UNORDERED_TWO_PARTIAL = "unordered_two_partial", "Выбор двух: порядок не важен (0–2)"
+        EGE_MULTIPLE_CHOICE = "ege_multiple_choice", "ЕГЭ: множественный выбор (0–2)"
+        UNORDERED_EXACT = "unordered_exact", "Выбор двух: точное совпадение (0–1)"
         PARTIAL_PAIRS = "partial_pairs", "Partial pairs (0-2)"
         EGE_PAIRS_2027 = "ege_pairs_2027", "ЕГЭ 2027: пара чисел, перестановка — 1 балл"
         PARTIAL_ROWS = "partial_rows", "Partial rows (0-2)"
@@ -248,8 +250,10 @@ class TaskType(TimeStampedModel):
 
         if self.exam_version and self.exam_version.subject_id != self.subject_id:
             raise ValidationError({"exam_version": "Exam version must match task subject."})
-        if self.scoring_scheme in {self.ScoringScheme.ORDERED_ONE_ERROR, self.ScoringScheme.UNORDERED_TWO_PARTIAL} and self.max_score != 2:
+        if self.scoring_scheme in {self.ScoringScheme.ORDERED_ONE_ERROR, self.ScoringScheme.UNORDERED_TWO_PARTIAL, self.ScoringScheme.EGE_MULTIPLE_CHOICE} and self.max_score != 2:
             raise ValidationError({"max_score": "Для этого правила максимальный балл должен быть равен 2."})
+        if self.scoring_scheme == self.ScoringScheme.UNORDERED_EXACT and self.max_score != 1:
+            raise ValidationError({"max_score": "Для этого правила максимальный балл должен быть равен 1."})
 
     def save(self, *args, **kwargs):
         self._normalize_slug()
@@ -1450,9 +1454,12 @@ class ExamBlueprintItem(TimeStampedModel):
             ):
                 raise ValidationError({"task_type": "Task type must match blueprint exam version."})
         if self.task_type_id and self.task_type.scoring_scheme in {
-            TaskType.ScoringScheme.ORDERED_ONE_ERROR, TaskType.ScoringScheme.UNORDERED_TWO_PARTIAL
+            TaskType.ScoringScheme.ORDERED_ONE_ERROR, TaskType.ScoringScheme.UNORDERED_TWO_PARTIAL,
+            TaskType.ScoringScheme.EGE_MULTIPLE_CHOICE
         } and self.score_override not in (None, 2):
             raise ValidationError({"score_override": "Для этого правила максимальный балл должен быть равен 2."})
+        if self.task_type_id and self.task_type.scoring_scheme == TaskType.ScoringScheme.UNORDERED_EXACT and self.score_override not in (None, 1):
+            raise ValidationError({"score_override": "Для этого правила максимальный балл должен быть равен 1."})
 
 
 class VariantPage(TimeStampedModel):

@@ -158,7 +158,8 @@ class WrittenSolutionTests(TestCase):
         url = reverse('solution-phone', args=[token_for(self.solution)])
         phone.get(url)
         self.assertEqual(phone.post(url, {'photos': jpeg()}).status_code, 403)
-        csrf = phone.cookies['csrftoken'].value
+        from django.conf import settings
+        csrf = phone.cookies[settings.CSRF_COOKIE_NAME].value
         self.assertEqual(phone.post(url, {'photos': jpeg(), 'csrfmiddlewaretoken': csrf}).status_code, 302)
 
     def test_invalid_batch_does_not_partially_save_and_limits_apply(self):

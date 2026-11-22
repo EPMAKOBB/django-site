@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from typing import Any, Optional
+from collections import Counter
 
 from apps.recsys.forms import compare_answers
 from apps.recsys.models import TaskType
@@ -60,6 +61,23 @@ def grade_answer(
 ) -> tuple[Optional[int], Optional[bool]]:
     if scoring_scheme == TaskType.ScoringScheme.MANUAL_SCALED:
         return None, None
+
+    if scoring_scheme in {TaskType.ScoringScheme.EGE_MULTIPLE_CHOICE, TaskType.ScoringScheme.UNORDERED_EXACT}:
+        validate_digit_reference(scoring_scheme, correct_answer, max_score)
+        expected = Counter(digit_sequence(correct_answer))
+        actual_digits = digit_sequence(response_value)
+        if actual_digits is None:
+            return 0, False
+        actual = Counter(actual_digits)
+        if scoring_scheme == TaskType.ScoringScheme.UNORDERED_EXACT:
+            score = int(actual == expected)
+        else:
+            # Count symbols, not sets: repeated symbols must not disappear.
+            missing = sum((expected - actual).values())
+            extra = sum((actual - expected).values())
+            errors = max(missing, extra)  # one substitution, omission or addition
+            score = 2 if errors == 0 else 1 if errors == 1 else 0
+        return score, score == max_score
 
     if scoring_scheme in {TaskType.ScoringScheme.ORDERED_ONE_ERROR, TaskType.ScoringScheme.UNORDERED_TWO_PARTIAL}:
         validate_digit_reference(scoring_scheme, correct_answer, max_score)

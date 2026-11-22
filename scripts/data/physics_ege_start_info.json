@@ -1,0 +1,16 @@
+{
+  "source_filename": "Fizika_EGE-2026_Otkrytyj_variant_FIPI.pdf",
+  "source_sha256": "f4a2f6f769fc230c8bbfa2766f0a800f571ec6e22d71fef7551137c9949d3a62",
+  "pdf_page": 1,
+  "crop_points": [
+    31,
+    67,
+    418,
+    533
+  ],
+  "render_scale": 3,
+  "image_path": "static/images/exams/physics-ege/start-instructions.png",
+  "image_sha256": "ec23235b91a94108ca26c980ffbd5f2bc7160ee449a68fb3698ae51a4a4bf96c",
+  "width": 1161,
+  "height": 1398
+}

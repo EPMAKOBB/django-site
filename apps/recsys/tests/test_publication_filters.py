@@ -93,6 +93,49 @@ class PublicationFiltersTests(TestCase):
 
         self.assertEqual(response.status_code, 404)
 
+    def test_related_variant_is_listed_without_moving_its_exam(self):
+        historical=ExamVersion.objects.create(name='Previous year',slug='previous-year',subject=self.subject)
+        historical_type=TaskType.objects.create(name='Historical type',subject=self.subject,exam_version=historical)
+        task=Task.objects.create(title='Historical published task',status=Task.Status.PUBLISHED,
+            subject=self.subject,exam_version=historical,type=historical_type)
+        template=VariantTemplate.objects.create(name='Historical public variant',slug='historical-public',
+            exam_version=historical,is_public=True,kind='official')
+        variant_service.ensure_variant_page(template,is_public=True)
+        template.template_tasks.create(task=task,order=1)
+        self.exam.publication_info={'additional_variant_slugs':[template.slug,template.slug]}
+        self.exam.save()
+        response=self.client.get(reverse('exam-page',args=[self.exam.slug]))
+        self.assertEqual(list(response.context['static_variants']),[template])
+        self.assertContains(response,template.name)
+        template.refresh_from_db();self.assertEqual(template.exam_version_id,historical.pk)
+        # The public-block refresh follows the same rules as the full landing.
+        response=self.client.get(reverse('exam-public-blocks',args=[self.exam.slug]))
+        self.assertContains(response,template.name)
+        task.status=Task.Status.DRAFT;task.save(update_fields=['status'])
+        response=self.client.get(reverse('exam-page',args=[self.exam.slug]))
+        self.assertEqual(list(response.context['static_variants']),[])
+
+    def test_related_variants_cannot_expose_private_foreign_or_archived_catalogs(self):
+        historical=ExamVersion.objects.create(name='Other source',slug='other-source',subject=self.subject)
+        historical_type=TaskType.objects.create(name='Other source type',subject=self.subject,exam_version=historical)
+        task=Task.objects.create(title='Related published task',status=Task.Status.PUBLISHED,
+            subject=self.subject,exam_version=historical,type=historical_type)
+        template=VariantTemplate.objects.create(name='Related variant',slug='related-filter-test',
+            exam_version=historical,is_public=False,kind='official')
+        page=variant_service.ensure_variant_page(template,is_public=False)
+        template.template_tasks.create(task=task,order=1)
+        self.exam.publication_info={'additional_variant_slugs':[template.slug]};self.exam.save()
+        url=reverse('exam-page',args=[self.exam.slug])
+        self.assertEqual(list(self.client.get(url).context['static_variants']),[])
+        template.is_public=True;template.save(update_fields=['is_public'])
+        page.is_public=True;page.save(update_fields=['is_public'])
+        historical.exam_kind='oge';historical.save(update_fields=['exam_kind'])
+        self.assertEqual(list(self.client.get(url).context['static_variants']),[])
+        historical.exam_kind='';historical.status='archived';historical.save(update_fields=['exam_kind','status'])
+        self.assertEqual(list(self.client.get(url).context['static_variants']),[])
+        historical.status='draft';historical.subject=Subject.objects.create(name='Foreign subject');historical.save()
+        self.assertEqual(list(self.client.get(url).context['static_variants']),[])
+
     def test_private_assigned_variant_with_draft_task_start_does_not_500(self):
         draft = self._task("Draft task", Task.Status.DRAFT)
         self._task("Replacement task", Task.Status.PUBLISHED)

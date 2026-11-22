@@ -53,12 +53,17 @@ def digit_sequence(value, *, allow_empty_cells=False):
 
 
 def validate_digit_reference(scheme, answer, max_score):
-    if scheme not in {"ordered_one_error", "unordered_two_partial"}:
+    if scheme not in {"ordered_one_error", "unordered_two_partial", "ege_multiple_choice", "unordered_exact"}:
         return
-    if max_score != 2:
-        raise ValueError("Для этого правила максимальный балл должен быть равен 2.")
+    required_max = 1 if scheme == "unordered_exact" else 2
+    if max_score != required_max:
+        raise ValueError(f"Для этого правила максимальный балл должен быть равен {required_max}.")
     expected = digit_sequence(answer)
     if not expected:
         raise ValueError("Эталон должен быть непустой последовательностью цифр.")
     if scheme == "unordered_two_partial" and (len(expected) != 2 or len(set(expected)) != 2):
         raise ValueError("Эталон выбора двух должен содержать ровно две разные цифры.")
+    if scheme == "unordered_exact" and (len(expected) != 2 or len(set(expected)) != 2):
+        raise ValueError("Эталон точного выбора должен содержать две разные цифры.")
+    if scheme == "ege_multiple_choice" and (len(expected) not in (2, 3) or len(set(expected)) != len(expected)):
+        raise ValueError("Эталон множественного выбора ЕГЭ должен содержать две или три разные цифры.")
