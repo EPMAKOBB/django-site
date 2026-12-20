@@ -111,7 +111,9 @@ def build_type_progress_map(
             for tag_id in required.intersection(tag.pk for tag in task.tags.all()):
                 key = (task_type.pk, tag_id)
                 tasks_per_type_tag[key] = tasks_per_type_tag.get(key, 0) + 1
-                if any(row["context_snapshot"].get("tag_ids") is None or tag_id in row["context_snapshot"]["tag_ids"] for row in compatible):
+                # Snapshots preserve historical labels. Current topic coverage
+                # follows today's classification of the same compatible task.
+                if compatible:
                     solved_by_type_tag[key] = solved_by_type_tag.get(key, 0) + 1
         inherited_by_type[task_type.pk] = len(inherited)
 

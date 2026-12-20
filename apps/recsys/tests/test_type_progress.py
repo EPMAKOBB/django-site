@@ -19,6 +19,30 @@ from courses.services import get_base_module_mastery_percent
 
 
 class TypeProgressServiceTests(TestCase):
+    def test_retagged_task_keeps_compatible_success_without_rewriting_history(self):
+        attempt = Attempt.objects.create(user=self.user, task=self.task_one, is_correct=True)
+        Attempt.objects.filter(pk=attempt.pk).update(
+            context_snapshot={'tag_ids': [self.tag_divisors.pk]},
+            task_snapshot={'type': 'static', 'description': self.task_one.description,
+                           'correct_answer': self.task_one.correct_answer})
+        self.task_one.tags.set([self.tag_masks])
+        info = build_type_progress_map(user=self.user, task_type_ids=[self.task_type.pk])[self.task_type.pk]
+        entry = next(e for e in info.tag_progress if e.tag.pk == self.tag_masks.pk)
+        self.assertEqual(entry.solved_count, 1)
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.context_snapshot['tag_ids'], [self.tag_divisors.pk])
+
+    def test_retagging_does_not_credit_changed_question(self):
+        attempt = Attempt.objects.create(user=self.user, task=self.task_one, is_correct=True)
+        Attempt.objects.filter(pk=attempt.pk).update(
+            context_snapshot={'tag_ids': [self.tag_divisors.pk]},
+            task_snapshot={'type': 'static', 'description': 'Different original question',
+                           'correct_answer': self.task_one.correct_answer})
+        self.task_one.tags.set([self.tag_masks])
+        info = build_type_progress_map(user=self.user, task_type_ids=[self.task_type.pk])[self.task_type.pk]
+        entry = next(e for e in info.tag_progress if e.tag.pk == self.tag_masks.pk)
+        self.assertEqual(entry.solved_count, 0)
+
     def setUp(self):
         self.user = get_user_model().objects.create_user(username="student")
         self.subject = Subject.objects.create(name="Информатика")
