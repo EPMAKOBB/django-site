@@ -45,9 +45,9 @@
             {% if row.type.description %}<p class="exam-type-card__full-description">{{ row.type.description }}</p>{% endif %}
             <div class="exam-type-card__details-meta"><span class="muted">Прогресс по типу</span><span class="badge exam-type-card__status" data-type-status>{% trans "Ждем данные" %}</span></div>
 
-            {% if row.required_tags and not is_authenticated or row.required_tags and exam.status == 'archived' %}
+            {% if row.available_tags and not is_authenticated or row.available_tags and exam.status == 'archived' %}
               <div class="exam-type-card__tags">
-                {% for tag in row.required_tags %}
+                {% for tag in row.available_tags %}
                   <span class="type-tag" data-tag-id="{{ tag.id }}" style="--tag-progress:0%;">
                     <span class="type-tag__label">{{ tag.name }}</span>
                   </span>

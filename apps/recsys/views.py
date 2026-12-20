@@ -312,11 +312,18 @@ def _exam_public_context(catalog, exam, request):
             is_public=True, page__is_public=True,
         ).select_related("page").order_by("display_order", "name")
     )
+    from .service_utils.topic_filters import available_tags_by_type
+    structure = exam_structure(catalog, exam["pk"])
+    topics = (available_tags_by_type(row["type"]["id"] for row in structure["type_rows"])
+              if exam["status"] != "archived" else {})
+    for row in structure["type_rows"]:
+        row["available_tags"] = (row["required_tags"] if exam["status"] == "archived"
+                                 else topics.get(row["type"]["id"], []))
     return {
         "exam": exam,
         "is_authenticated": request.user.is_authenticated,
         "static_variants": static_variants,
-        **exam_structure(catalog, exam["pk"]),
+        **structure,
     }
 
 
